@@ -49,6 +49,15 @@ sponsors:
     description: >
       Pacific Lock Company (PACLOCK®) is a veteran-led security manufacturer headquartered in Valencia, California, and part of ASSA ABLOY. PACLOCK specializes in high-security padlocks, custom-engineered locking solutions, and innovative security technologies, serving locksmiths, businesses, and security enthusiasts worldwide.
 
+  - name: "LARPA"
+    url: "https://larpa.tech/"
+    logo: "/assets/img/sponsors/larpa.png"
+    description: |
+      LARPA.TECH is the workshop behind a small conspiracy for good.  
+      Operating where hacking, human connection, and collective curiosity
+      collide, we believe the future is something we create together, not
+      something we wait for.
+
   - name: "NolaCon"
     url: "https://www.nolacon.com/"
     logo: "/assets/img/sponsors/nolacon.png"
