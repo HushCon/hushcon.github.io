@@ -82,7 +82,7 @@ days:
         speaker: ""
       - time: "16:00"
         title: "Every Price Has a Frequency: Reverse Engineering a Retail ESL Ecosystem from Shelf to SDR"
-        speaker: "Groktar"
+        speaker: "Groktar & 0xD34D"
       - time: "17:00"
         title: "Closing Remarks"
         speaker: "HushCon Staff"
