@@ -33,7 +33,7 @@ days:
         title: "Lunch"
       - time: "13:00"
         title: "Cryptographic Advancements for MacOS TCC Bypasses"
-        speaker: "Jonathan Bar (\"JBO\")"
+        speaker: "Jonathan Bar Or (\"JBO\")"
       - time: "14:00"
         title: "Regular, Plus, or Free: Gas Station Security at Its Finest (And Worst)"
         speaker: "Kiwi"
